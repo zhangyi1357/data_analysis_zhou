@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local editor
+.vscode/
+
+# Pipeline runtime artifacts
+outputs/
+cache/
+
+# Archives
+*.zip
+
+# Raw datasets (keep code-only repository)
+*.xlsx
+~$*.xlsx
